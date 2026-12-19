@@ -1,0 +1,9 @@
+V,density,E,Measured Dijkstra (ms),Measured Floyd preprocessing (ms),Measured break-even Q*,Proxy break-even Q*
+20,sparse,80,0.0074,0.213,28.8,18.5
+20,dense,95,0.0083,0.265,31.9,16.1
+50,sparse,200,0.0202,2.131,105.5,88.6
+50,dense,612,0.042,4.462,106.2,33.5
+100,sparse,400,0.0437,14.339,328.1,301.0
+100,dense,2475,0.1442,35.759,248.0,58.5
+200,sparse,800,0.0973,112.438,1155.6,1046.6
+200,dense,9950,0.5405,361.132,668.1,103.1

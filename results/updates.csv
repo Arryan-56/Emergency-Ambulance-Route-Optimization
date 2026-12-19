@@ -1,0 +1,13 @@
+V,density,E,update,change,old route (min),new route (min),route changed?,Dijkstra update-to-answer (ms),Floyd recompute-to-answer (ms),Floyd / Dijkstra
+50,sparse,200,traffic jam (weight x4),"(48, 46): 18.3 -> 73.2 min",30.5,41.3,True,0.03,2.24,73.5
+50,sparse,199,road closure,"closed (3, 10) (was 12.2 min)",41.3,45.9,True,0.031,2.24,72.5
+50,dense,612,traffic jam (weight x4),"(40, 3): 34.9 -> 139.6 min",70.4,90.1,True,0.074,4.35,58.5
+50,dense,611,road closure,"closed (40, 33) (was 22.5 min)",90.1,93.8,True,0.072,4.38,61.2
+100,sparse,400,traffic jam (weight x4),"(98, 32): 20.8 -> 83.2 min",20.8,22.9,True,0.097,14.55,150.7
+100,sparse,399,road closure,"closed (98, 5) (was 4.9 min)",22.9,33.5,True,0.071,14.61,206.4
+100,dense,2475,traffic jam (weight x4),"(75, 79): 3.9 -> 15.6 min",23.6,29.5,True,0.295,37.22,126.1
+100,dense,2474,road closure,"closed (75, 83) (was 29.5 min)",29.5,29.7,True,0.267,34.8,130.3
+200,sparse,800,traffic jam (weight x4),"(196, 96): 11.5 -> 46.0 min",72.6,107.1,False,0.145,114.7,792.9
+200,sparse,799,road closure,"closed (32, 164) (was 6.0 min)",107.1,107.5,True,0.141,114.39,811.5
+200,dense,9950,traffic jam (weight x4),"(25, 163): 5.6 -> 22.4 min",15.7,16.1,True,1.279,370.48,289.7
+200,dense,9949,road closure,"closed (74, 62) (was 16.1 min)",16.1,17.3,True,1.405,370.93,264.0

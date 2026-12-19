@@ -1,0 +1,25 @@
+V,density,calls between updates (k),Dijkstra per cycle (ms),Floyd per cycle (ms),Better
+20,sparse,1,0.007,0.213,Dijkstra
+20,sparse,10,0.074,0.213,Dijkstra
+20,sparse,100,0.74,0.213,Floyd
+20,dense,1,0.008,0.265,Dijkstra
+20,dense,10,0.083,0.265,Dijkstra
+20,dense,100,0.83,0.265,Floyd
+50,sparse,1,0.02,2.131,Dijkstra
+50,sparse,10,0.202,2.131,Dijkstra
+50,sparse,100,2.02,2.131,Dijkstra
+50,dense,1,0.042,4.462,Dijkstra
+50,dense,10,0.42,4.462,Dijkstra
+50,dense,100,4.2,4.462,Dijkstra
+100,sparse,1,0.044,14.339,Dijkstra
+100,sparse,10,0.437,14.339,Dijkstra
+100,sparse,100,4.37,14.339,Dijkstra
+100,dense,1,0.144,35.759,Dijkstra
+100,dense,10,1.442,35.759,Dijkstra
+100,dense,100,14.42,35.759,Dijkstra
+200,sparse,1,0.097,112.438,Dijkstra
+200,sparse,10,0.973,112.438,Dijkstra
+200,sparse,100,9.73,112.438,Dijkstra
+200,dense,1,0.54,361.132,Dijkstra
+200,dense,10,5.405,361.132,Dijkstra
+200,dense,100,54.05,361.132,Dijkstra

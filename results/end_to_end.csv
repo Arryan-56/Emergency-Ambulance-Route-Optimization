@@ -1,0 +1,25 @@
+V,density,E,Q,Dijkstra different sources (ms),Dijkstra same source (ms),Floyd pre + lookups (ms),Floyd lookups only (ms),Faster (different sources)
+20,sparse,80,1,0.008,0.008,0.213,0.0002,Dijkstra
+20,sparse,80,10,0.078,0.008,0.213,0.0005,Dijkstra
+20,sparse,80,100,0.823,0.009,0.216,0.0027,Floyd
+20,dense,95,1,0.011,0.01,0.265,0.0002,Dijkstra
+20,dense,95,10,0.1,0.011,0.265,0.0004,Dijkstra
+20,dense,95,100,0.946,0.012,0.267,0.0024,Floyd
+50,sparse,200,1,0.022,0.02,2.131,0.0002,Dijkstra
+50,sparse,200,10,0.22,0.021,2.131,0.0004,Dijkstra
+50,sparse,200,100,2.287,0.022,2.134,0.0026,Floyd
+50,dense,612,1,0.044,0.044,4.462,0.0002,Dijkstra
+50,dense,612,10,0.456,0.043,4.462,0.0005,Dijkstra
+50,dense,612,100,4.606,0.045,4.465,0.0027,Floyd
+100,sparse,400,1,0.047,0.045,14.339,0.0002,Dijkstra
+100,sparse,400,10,0.497,0.048,14.339,0.0004,Dijkstra
+100,sparse,400,100,4.853,0.047,14.342,0.0027,Dijkstra
+100,dense,2475,1,0.155,0.145,35.759,0.0002,Dijkstra
+100,dense,2475,10,1.55,0.153,35.759,0.0004,Dijkstra
+100,dense,2475,100,15.385,0.144,35.762,0.0026,Dijkstra
+200,sparse,800,1,0.104,0.093,112.438,0.0002,Dijkstra
+200,sparse,800,10,1.018,0.104,112.438,0.0004,Dijkstra
+200,sparse,800,100,10.285,0.103,112.441,0.0027,Dijkstra
+200,dense,9950,1,0.59,0.553,361.132,0.0002,Dijkstra
+200,dense,9950,10,5.443,0.522,361.132,0.0004,Dijkstra
+200,dense,9950,100,57.093,0.534,361.135,0.0027,Dijkstra
